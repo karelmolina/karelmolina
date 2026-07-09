@@ -9,6 +9,7 @@ I design and develop scalable backend systems — from API architecture and data
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)](https://gitlab.com/karelmolinaz)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/karelmolina)
 [![Download CV](https://img.shields.io/badge/📄%20Download%20CV-blue)](./Karel_Molina_CV.md)
+[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-2ea44f)](https://karelmolina.github.io/)
 
 ---
 
@@ -84,7 +85,8 @@ I design and develop scalable backend systems — from API architecture and data
 - 💼 [linkedin.com/in/karel-molina](https://linkedin.com/in/karel-molina)
 - 🦊 [gitlab.com/karelmolinaz](https://gitlab.com/karelmolinaz)
 - 🐙 [github.com/karelmolina](https://github.com/karelmolina)
+- 🌐 [karelmolina.github.io](https://karelmolina.github.io/)
 
 ---
 
-*Last updated: March 2026*
+*Last updated: July 2026*
