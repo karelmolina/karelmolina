@@ -32,7 +32,7 @@ mongodb            ██████████     5y
 docker · kamal     ██████████     5y
 postgresql         ████           2y
 go                 █              side projects
-dart · flutter     █              2026 · ai-assisted
+dart · flutter     █              2026 · ai
 ```
 
 ### `~ $ ls -t | head -5`
@@ -58,4 +58,4 @@ contributions  1,175  (last 12 months)
 
 [GitHub](https://github.com/karelmolina) · [LinkedIn](https://linkedin.com/in/karel-molina) · [Portfolio](https://karelmolina.github.io/) · [karelmzuniga@gmail.com](mailto:karelmzuniga@gmail.com)
 
-<sub>Years of experience come from my CV dates. GitHub's language stats rank Dart first (34% of bytes) because a Flutter app repo dominates the byte count — not because that's where the work is. Recent repos exclude this one.</sub>
+<sub>Years of experience come from my CV dates. GitHub's language stats rank Dart first (34% of bytes) because a Flutter app repo dominates the byte count — that repo is 2026 and heavily AI-assisted, not where the work is. Recent repos exclude this one.</sub>
