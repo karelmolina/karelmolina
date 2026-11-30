@@ -32,7 +32,7 @@ mongodb            ██████████     5y
 docker · kamal     ██████████     5y
 postgresql         ████           2y
 go                 █              side projects
-dart · flutter     █              2026 · ai
+dart · flutter     █              2026 · ai-assisted
 ```
 
 ### `~ $ ls -t | head -5`
