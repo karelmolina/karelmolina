@@ -25,14 +25,14 @@ releases via kamal + github actions
 ### `~ $ cat stack.txt`
 
 ```text
-node · typescript  ████████████████████   6y
-ruby · rails       ██████████             3y
-aws                █████████████████      5y
-mongodb            █████████████████      5y
-docker · kamal     █████████████████      5y
-postgresql         ███████                2y
-go                 ██                     side projects
-dart · flutter     ██                     2026 · ai-assisted
+node · typescript  ████████████   6y
+ruby · rails       ██████         3y
+aws                ██████████     5y
+mongodb            ██████████     5y
+docker · kamal     ██████████     5y
+postgresql         ████           2y
+go                 █              side projects
+dart · flutter     █              2026 · ai
 ```
 
 ### `~ $ ls -t | head -5`
