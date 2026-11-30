@@ -1,20 +1,23 @@
 ### `~ $ whoami`
 
 ```text
-karel eduardo molina zúniga — senior software engineer
-location    managua, nicaragua  ·  utc-6  ·  remote-first
-focus       backend · apis · performance · cloud infra
-now         dragontec — shipment tracking platform + cloud footprint
+karel eduardo molina zúniga
+senior software engineer · managua, nicaragua
+utc-6 · remote-first
+
+focus   backend · apis · performance · cloud infra
+now     dragontec — shipment tracking + cloud
 ```
 
 ### `~ $ cat now.txt`
 
 ```text
-own the shipment tracking platform (laravel + queue workers) and the
-full cloud footprint: aws (ec2 · route53 · s3), firebase, google cloud
+own the shipment tracking platform (laravel
++ queue workers) and the full cloud footprint:
+aws (ec2 · route53 · s3), firebase, gcp
 
-leading phase 0 of a warehouse inventory rebuild (nestjs · refine ·
-quickbooks integration for invoicing)
+leading phase 0 of a warehouse inventory
+rebuild (nestjs · refine · quickbooks)
 
 releases via kamal + github actions
 ```
@@ -30,7 +33,7 @@ shell       ███                    5%
 ruby        ███                    4%
 ```
 
-### `~ $ ls -t | head -5`  (excl. this repo)
+### `~ $ ls -t | head -5`
 
 ```text
 2026-07-09  karelmolina.github.io
