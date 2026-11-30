@@ -25,12 +25,14 @@ releases via kamal + github actions
 ### `~ $ cat stack.txt`
 
 ```text
-dart        ████████████████████  34%
-javascript  ████████████████      26%
-typescript  █████████             15%
-go          ████                   7%
-shell       ███                    5%
-ruby        ███                    4%
+node · typescript  ████████████████████   6y
+ruby · rails       ██████████             3y
+aws                █████████████████      5y
+mongodb            █████████████████      5y
+docker · kamal     █████████████████      5y
+postgresql         ███████                2y
+go                 ██                     side projects
+dart · flutter     ██                     2026 · ai-assisted
 ```
 
 ### `~ $ ls -t | head -5`
@@ -42,16 +44,6 @@ ruby        ███                    4%
 2026-05-26  dragontec
 2026-05-10  boxful-orders
 ```
-
-### `~ $ ls projects --sort=stars`
-
-| Project | About | Lang | ★ |
-|---------|-------|------|---|
-| [dotfiles](https://github.com/karelmolina/dotfiles) | Experimental configuration for vim and tmux | Shell | 3 |
-| [Go5](https://github.com/karelmolina/Go5) | — | Go | 1 |
-| [boxful-orders](https://github.com/karelmolina/boxful-orders) | — | TypeScript | 0 |
-| [session-manager](https://github.com/karelmolina/session-manager) | — | Go | 0 |
-| [echo-chat](https://github.com/karelmolina/echo-chat) | — | TypeScript | 0 |
 
 ### `~ $ stats`
 
@@ -66,4 +58,4 @@ contributions  1,175  (last 12 months)
 
 [GitHub](https://github.com/karelmolina) · [LinkedIn](https://linkedin.com/in/karel-molina) · [Portfolio](https://karelmolina.github.io/) · [karelmzuniga@gmail.com](mailto:karelmzuniga@gmail.com)
 
-<sub>Every line is real data, pulled from the GitHub API on 2026-11-30 — no invented numbers. Language split is by bytes (linguist) across public non-fork repos.</sub>
+<sub>Years of experience come from my CV dates. GitHub's language stats rank Dart first (34% of bytes) because a Flutter app repo dominates the byte count — not because that's where the work is. Recent repos exclude this one.</sub>
