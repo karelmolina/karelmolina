@@ -1,92 +1,66 @@
-# Hey, I'm Karel Molina 👋
+### `~ $ whoami`
 
-Senior Backend Engineer with 6+ years building high-availability systems. Based in Managua, Nicaragua 🇳🇮
+```text
+karel eduardo molina zúniga — senior software engineer
+location    managua, nicaragua  ·  utc-6  ·  remote-first
+focus       backend · apis · performance · cloud infra
+now         dragontec — shipment tracking platform + cloud footprint
+```
 
-I design and develop scalable backend systems — from API architecture and database optimization to distributed systems and performance tuning. My work sits at the intersection of systems engineering, architecture patterns, and developer tooling.
+### `~ $ cat now.txt`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/karel-molina)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:karelmzuniga@gmail.com)
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)](https://gitlab.com/karelmolinaz)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/karelmolina)
-[![Download CV](https://img.shields.io/badge/📄%20Download%20CV-blue)](./Karel_Molina_CV.md)
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-2ea44f)](https://karelmolina.github.io/)
+```text
+own the shipment tracking platform (laravel + queue workers) and the
+full cloud footprint: aws (ec2 · route53 · s3), firebase, google cloud
 
----
+leading phase 0 of a warehouse inventory rebuild (nestjs · refine ·
+quickbooks integration for invoicing)
 
-## 🚀 What I Do
+releases via kamal + github actions
+```
 
-| Area | Description |
-|------|-------------|
-| **Backend Development** | API design, database optimization, distributed systems |
-| **Architecture** | Hexagonal architecture, repository pattern, dependency injection |
-| **Performance** | Query optimization, caching strategies, infrastructure cost reduction |
-| **Leadership** | Technical guidance, code review, mentoring junior developers |
+### `~ $ cat stack.txt`
 
----
+```text
+dart        ████████████████████  34%
+javascript  ████████████████      26%
+typescript  █████████             15%
+go          ████                   7%
+shell       ███                    5%
+ruby        ███                    4%
+```
 
-## 🛠️ Tech Stack
+### `~ $ ls -t | head -5`  (excl. this repo)
 
-### Languages & Frameworks
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+```text
+2026-07-09  karelmolina.github.io
+2026-06-26  dotfiles
+2026-05-27  Go5
+2026-05-26  dragontec
+2026-05-10  boxful-orders
+```
 
-### Databases & Caching
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+### `~ $ ls projects --sort=stars`
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+| Project | About | Lang | ★ |
+|---------|-------|------|---|
+| [dotfiles](https://github.com/karelmolina/dotfiles) | Experimental configuration for vim and tmux | Shell | 3 |
+| [Go5](https://github.com/karelmolina/Go5) | — | Go | 1 |
+| [boxful-orders](https://github.com/karelmolina/boxful-orders) | — | TypeScript | 0 |
+| [session-manager](https://github.com/karelmolina/session-manager) | — | Go | 0 |
+| [echo-chat](https://github.com/karelmolina/echo-chat) | — | TypeScript | 0 |
 
----
+### `~ $ stats`
 
-## 💼 Highlight Projects
+```text
+repositories   18  (public, non-fork)
+stars          4
+followers      6
+contributions  1,175  (last 12 months)
+```
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[dotfiles](https://gitlab.com/karelmolinaz/dotfiles)** | Development environment configs and automation scripts | Shell, Lua, Stow |
-| **Wilson** *(private)* | NestJS API + refine.dev dashboard for tournament and live video operations at FZ Sports | NestJS, MongoDB, AWS |
-| **Invoicing Automation** *(private)* | Custom system eliminating manual administrative overhead at TVUP | Node.js, MongoDB |
-| **AgNegocio ERP** | Rails 4→5 upgrade for Nicaraguan business platform | Ruby on Rails, PostgreSQL |
+### `~ $ contact`
 
----
+[GitHub](https://github.com/karelmolina) · [LinkedIn](https://linkedin.com/in/karel-molina) · [Portfolio](https://karelmolina.github.io/) · [karelmzuniga@gmail.com](mailto:karelmzuniga@gmail.com)
 
-## 🎯 Currently Working On
-
-- Exploring spec-driven development with AI-assisted tooling
-- Contributing to open-source development tools
-- Mentoring junior developers in testing and architecture patterns
-
----
-
-## 🌟 Beyond Code
-
-- 🎓 **Teaching Assistant** for Harvard's CS50 Nicaragua — supporting 50+ students annually
-- 👨‍🏫 **Mentor** for junior developers, focusing on testing, code review, and best practices
-- 🚀 **Advocate** for modern development workflows: pair programming, spec-driven development, AI-assisted tools
-
----
-
-## 💡 How I Work
-
-> Self-taught engineer — I research source code and technical documentation to solve problems. I believe in automating boring stuff and focusing on architecture decisions that scale.
-
----
-
-## 📫 Connect
-
-- 📧 [karelmzuniga@gmail.com](mailto:karelmzuniga@gmail.com)
-- 💼 [linkedin.com/in/karel-molina](https://linkedin.com/in/karel-molina)
-- 🦊 [gitlab.com/karelmolinaz](https://gitlab.com/karelmolinaz)
-- 🐙 [github.com/karelmolina](https://github.com/karelmolina)
-- 🌐 [karelmolina.github.io](https://karelmolina.github.io/)
-
----
-
-*Last updated: July 2026*
+<sub>Every line is real data, pulled from the GitHub API on 2026-11-30 — no invented numbers. Language split is by bytes (linguist) across public non-fork repos.</sub>
